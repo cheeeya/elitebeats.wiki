@@ -1,5 +1,5 @@
 Welcome to the [soundcloud clone] wiki!
-# [PROJECT NAME HERE] Design Documents
+# [something music project] Design Documents
 
 * [MVP List](https://github.com/cheeeya/soundcloud/wiki/MVP-List)
 * [Component Hierarchy](https://github.com/cheeeya/soundcloud/wiki/Component-Hierarchy)

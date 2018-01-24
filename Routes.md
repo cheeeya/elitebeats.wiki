@@ -18,3 +18,4 @@
 ## Frontend Routes
 * `/login`
 * `/signup`
+* `/users/:user_id

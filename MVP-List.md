@@ -7,6 +7,6 @@
 7. User pages
 
 BONUSES
-8. Wave Forms
+8. Waveform
 9. Playlists
 10. Likes

@@ -20,9 +20,9 @@
 ## Side Section
 * Side Section  
   * Components
-   * Follow List
-   * Liked Song List
-   * Listening History List 
+    * Follow List
+    * Liked Song List
+    * Listening History List 
 
 ## Bottom Music Bar
 * Bottom Music Bar

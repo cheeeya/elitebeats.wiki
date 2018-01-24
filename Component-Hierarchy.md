@@ -11,12 +11,15 @@
 * Nav Bar
   * Components:
     * Session
+    * Song/User Search
 
 ## Main Page
 * Main Page
   * Side Section
   * Components:
-    * Song List
+    * Dashboard: Song Index Container
+    * Dashboard: Song Show Container
+    * Song Upload
 
 ## Side Section
 * Side Section  

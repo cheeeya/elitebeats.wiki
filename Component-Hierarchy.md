@@ -14,6 +14,16 @@
 ## Main Page
 * Main Page
   * Side Section
+  * Components:
+    * Song List
+
+## Side Section
+  *Components
+   * Follow List
+   * Liked Song List
+   * Listening History List 
 
 ## Bottom Music Bar
 * Bottom Music Bar
+  * Components
+   * Song Queue

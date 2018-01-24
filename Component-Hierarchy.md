@@ -9,7 +9,8 @@
 
 ## Nav Bar
 * Nav Bar
-  * Components: Session
+  * Components:
+    * Session
 
 ## Main Page
 * Main Page
@@ -27,4 +28,4 @@
 ## Bottom Music Bar
 * Bottom Music Bar
   * Components
-   * Song Queue
+    * Song Queue

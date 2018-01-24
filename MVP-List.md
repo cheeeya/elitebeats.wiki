@@ -9,7 +9,7 @@ soundcloud clone
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ### 5. Playing songs with progress bar with continuous play
-* 
+* Plays song and automatically plays next song after song completion
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature

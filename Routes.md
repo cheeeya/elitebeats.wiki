@@ -20,6 +20,6 @@
 ## Frontend Routes
 * `/login`
 * `/signup`
-* `/users/:user_id
+* `/users/:user_id`
 * `/songs/new`
-* `/songs/:song_id
+* `/songs/:song_id`

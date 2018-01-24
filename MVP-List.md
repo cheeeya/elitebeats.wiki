@@ -4,7 +4,7 @@ soundcloud clone
 ### 2. A production README
 ### 3. Hosting on Heroku
 ### 4. Song CRUD
-* 
+* Users can create, read, update, and delete songs
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
@@ -14,12 +14,12 @@ soundcloud clone
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ### 6. Comments
-* 
+* Users can view and leave comments on songs
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ### 7. User pages
-* 
+* Users have their own profile pages
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature

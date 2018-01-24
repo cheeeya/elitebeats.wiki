@@ -3,7 +3,9 @@
 ## HTML
 
 ## API Endpoints
-### Users
-### Session
+### users
+### session
+### songs
+### comments
 
 ## Frontend Routes

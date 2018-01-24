@@ -1,7 +1,7 @@
 # Routes
 
 ## HTML
-
+* `GET` `root`
 ## API Endpoints
 ### `users`
 * `GET`

@@ -7,3 +7,10 @@
     * Main Page
     * Side Section
     * Bottom Music Player
+* Nav Bar
+
+* Main Page
+
+* Side Section
+
+* Bottom Music Player

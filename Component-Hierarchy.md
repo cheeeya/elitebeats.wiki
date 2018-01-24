@@ -18,7 +18,7 @@
     * Song List
 
 ## Side Section
-  *Components
+  * Components
    * Follow List
    * Liked Song List
    * Listening History List 

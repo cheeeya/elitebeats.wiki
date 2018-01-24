@@ -12,6 +12,7 @@
 ### `songs`
 * `GET`
 * `POST`
+* `DELETE`
 ### `comments`
 * `POST`
 

@@ -9,10 +9,11 @@
 
 ## Nav Bar
 * Nav Bar
-  * Components:
+  * Components: Session
 
 ## Main Page
 * Main Page
+  * Side Section
 
 ## Bottom Music Bar
 * Bottom Music Bar

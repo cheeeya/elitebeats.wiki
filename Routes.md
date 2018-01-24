@@ -13,6 +13,7 @@
 * `GET`
 * `POST`
 * `DELETE`
+* `PATCH`
 ### `comments`
 * `POST`
 
@@ -20,3 +21,4 @@
 * `/login`
 * `/signup`
 * `/users/:user_id
+* `/songs/new`

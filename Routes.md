@@ -22,3 +22,4 @@
 * `/signup`
 * `/users/:user_id
 * `/songs/new`
+* `/songs/:song_id

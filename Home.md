@@ -1,4 +1,4 @@
-Welcome to the soundcloud wiki!
+Welcome to the [soundcloud clone] wiki!
 # [PROJECT NAME HERE] Design Documents
 
 * [MVP List](https://github.com/cheeeya/soundcloud/wiki/MVP-List)

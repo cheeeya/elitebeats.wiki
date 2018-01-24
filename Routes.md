@@ -16,3 +16,5 @@
 * `POST`
 
 ## Frontend Routes
+* `/login`
+* `/signup`

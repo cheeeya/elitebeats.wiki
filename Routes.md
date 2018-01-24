@@ -13,5 +13,6 @@
 * `GET`
 * `POST`
 ### `comments`
+* `POST`
 
 ## Frontend Routes

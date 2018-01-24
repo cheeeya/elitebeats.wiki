@@ -4,6 +4,8 @@
 
 ## API Endpoints
 ### `users`
+* `GET`
+* `POST`
 ### `session`
 ### `songs`
 ### `comments`

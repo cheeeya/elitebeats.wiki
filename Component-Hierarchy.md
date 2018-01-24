@@ -3,3 +3,7 @@
 ### Functional Component Hierarchy
 * Root
   * App
+    * Nav Bar
+    * Main Page
+    * Side Section
+    * Bottom Music Player

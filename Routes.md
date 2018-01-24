@@ -7,7 +7,11 @@
 * `GET`
 * `POST`
 ### `session`
+* `POST`
+* `DELETE`
 ### `songs`
+* `GET`
+* `POST`
 ### `comments`
 
 ## Frontend Routes

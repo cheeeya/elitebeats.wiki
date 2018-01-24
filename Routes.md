@@ -3,9 +3,9 @@
 ## HTML
 
 ## API Endpoints
-`### users`
-`### session`
-`### songs`
-`### comments`
+### `users`
+### `session`
+### `songs`
+### `comments`
 
 ## Frontend Routes

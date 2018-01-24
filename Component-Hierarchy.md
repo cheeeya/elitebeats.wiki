@@ -5,7 +5,7 @@
   * App
     * Nav Bar
     * Main Page
-    * Side Section
+      * Side Section
     * Bottom Music Bar
 ## Nav Bar
 * Nav Bar

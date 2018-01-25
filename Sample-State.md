@@ -1,6 +1,4 @@
 # Sample State
-`{   
-  entities: {   
-    songs: {   
-      1: {   
-`
+`{  
+entities: {  
+songs: {  `

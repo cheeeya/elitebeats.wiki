@@ -42,7 +42,8 @@
   * Components:
     * `SongIndexItem`
       * State: `songs[:id]`, `users[:id]`, `ui`
-## `SideBar`
+## Side Bar
+  * `SideBar`
   * Components:
     * `UsersIndexContainer` + `UsersIndex`
       * Route: `/#/users/usersId`

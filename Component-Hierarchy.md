@@ -36,4 +36,17 @@
   * State: `errors.login`
 
 ## Songs
-* 
+* `SongsIndexContainer` + `SongsIndex`
+  * Route: `/#/stream`
+  * State: `songs`, `users`
+  * Components:
+    * `SongIndexItem`
+      * State: `songs[:id]`, `users[:id]`, `ui`
+## `SideBar`
+  * Components:
+    * `UsersIndexContainer` + `UsersIndex`
+      * Route: `/#/users/usersId`
+      * State: `users`, `songs`
+      * Components: 
+        * `SongIndexItem`
+          * State: `songs[:id]`, `users[:id]`, `ui`

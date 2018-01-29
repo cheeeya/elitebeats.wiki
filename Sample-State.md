@@ -41,7 +41,7 @@
               id: 3,
               username: "somebody",
               img_url: "someurl",
-              info: "somebody"
+              info: "somebody",
               followers: [] 
             }
           },
@@ -51,14 +51,14 @@
              author_id: 3,
              song_id: 2,
              body: "Love this song!",
-             timestamp: 0:31,
+             song_timestamp: 0:31,
             },
             2: {
              id: 2,
              author_id: 3,
              song_id: 1,
              body: "Great song!",
-             timestamp: 0:00,
+             song_timestamp: 0:00,
             }
          }
       }

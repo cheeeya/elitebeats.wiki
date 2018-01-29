@@ -9,6 +9,7 @@
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
 |info|text|
+|follows_id|integer|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -16,14 +17,21 @@
 
 | column name | data type | details |
 |-|-|-|
-|id|integer|not null, primary key|
+|id|integer|not null| primary key|
+|author_id|integer|not null|
 |title|string|not null|
 |plays|integer|default: 0|
 |likes|integer|default: 0|
 |reposts|integer|default: 0|
 |description|text|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 ## `comments`
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null, primary key|
+|song_id|integer|not null|
+|author_id|integer|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|

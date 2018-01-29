@@ -74,11 +74,11 @@
 
 ## Comments
 * `CommentIndexContainer` + `CommentIndex`
-         * Route: `/#/songs/:songId/comments`
-         * State: `comments`, `songs`
-         * Components:
-           * `CommentIndexItem`
-           * State: `comments[:id]`, `songs[:id]`, `ui`
+  * Route: `/#/songs/:songId/comments`
+  * State: `comments`, `songs`
+  * Components:
+     * `CommentIndexItem`
+     * State: `comments[:id]`, `songs[:id]`, `ui`
 
 ## Side Bar
   * `SideBar`

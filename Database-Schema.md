@@ -18,7 +18,7 @@
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null| primary key|
-|author_id|integer|not null|
+|author_id|integer|not null, indexed, foreign key|
 |title|string|not null|
 |plays|integer|default: 0|
 |reposts|integer|default: 0|
@@ -31,8 +31,8 @@
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null, primary key|
-|song_id|integer|not null|
-|author_id|integer|not null|
+|song_id|integer|not null, indexed, foreign key|
+|author_id|integer|not null, indexed, foreign key|
 |body|text|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
@@ -44,10 +44,11 @@
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null, primary key|
-|user_id|integer|not null|
-|song_id|integer|not null|
+|user_id|integer|not null, indexed, foreign key|
+|song_id|integer|not null, indexed, foreign key|
 |id|integer|not null, primary key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * `user_id` references `users`
 * `song_id` references `songs`
+* index on `[:song_id, :user_id], unique: true`

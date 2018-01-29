@@ -12,7 +12,7 @@
   * Components:
     * `UserNavLinksContainer` + `UserNavLinks`
       * Route: `/#/users/:userId`
-      * State: `users[:id]
+      * State: `users[:id]`
     * `Song/User Search Bar`
 
 ## Music Bar

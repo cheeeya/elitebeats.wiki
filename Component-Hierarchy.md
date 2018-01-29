@@ -57,6 +57,10 @@
 
   * Route: `/#/songs/:songId`
   * State: `songs[:id]`, `users[:id]`, `ui`
+    * Components:
+      * `CommentsIndex`
+
+
 * `SongUploadContainer` + `SongUpload`
 
 

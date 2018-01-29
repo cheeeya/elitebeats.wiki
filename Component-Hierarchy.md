@@ -16,4 +16,5 @@
 ## Music Bar
 * `MusicBar`
   * Route: `/#/songs/:songId`
-  * State: `songs`, `ui`
+  * State: `songs[:id]`, `ui`
+Note: All other components are rendered inside of `MainPage`

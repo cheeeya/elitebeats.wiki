@@ -3,32 +3,17 @@
 ## Functional Component Hierarchy
 * `Root`
   * `App`
-    * `Nav Bar`
-    * `Main Page`
-    * `Bottom Music Bar`
+    * `NavBar`
+    * `MainPage`
+    * `MusicBar`
 
 ## Nav Bar
-* `Nav Bar`
+* `NavBar`
   * Components:
     * `UserNavLinksContainer` + `UserNavLinks`
     * `Song/User Search Bar`
 
-## Main Page
-* Main Page
-  * Side Section
-  * Components:
-    * Dashboard: Song Index Container
-    * Dashboard: Song Show Container
-    * Song Upload
-
-## Side Section
-* Side Section  
-  * Components
-    * Follow List
-    * Liked Song List
-    * Listening History List 
-
-## Bottom Music Bar
-* Bottom Music Bar
-  * Components
-    * Song Queue
+## Music Bar
+* `MusicBar`
+  * Route: `/#/songs/:songId`
+  * State: `songs`, `ui`

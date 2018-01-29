@@ -9,9 +9,9 @@
               plays: 402,
               likes: 9482,
               reposts: 524,
+              description: "Release date: December 2, 2017",
               comments: [
-                 2,
-                 4
+                 2
               ]
             },
             2: {
@@ -21,7 +21,9 @@
               plays: 42,
               likes: 57,
               reposts: 21,
-              comments: []
+              comments: [ 
+                 1 
+              ]
             }
           },
           users: {
@@ -40,5 +42,21 @@
               followers: [] 
             }
           },
-        }
-    }
+         comments: {
+            1: {
+             id: 1,
+             author_id: 3,
+             song_id: 2,
+             body: "Love this song!",
+             timestamp: 0:31,
+            },
+            2: {
+             id: 2,
+             author_id: 3,
+             song_id: 1,
+             body: "Great song!",
+             timestamp: 0:00,
+            }
+         }
+      }
+   }

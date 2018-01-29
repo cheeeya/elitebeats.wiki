@@ -58,7 +58,12 @@
   * Route: `/#/songs/:songId`
   * State: `songs[:id]`, `users[:id]`, `ui`
     * Components:
-      * `CommentsIndex`
+       * `CommentIndexContainer` + `CommentIndex`
+         * Route: `/#/songs/:songId/comments`
+         * State: `comments`, `songs`
+         * Components:
+           * `CommentIndexItem`
+           * State: `comments[:id]`, `songs[:id]`, `ui`
 
 
 * `SongUploadContainer` + `SongUpload`
@@ -69,12 +74,7 @@
 
 
 ## Comments
-  * `CommentIndexContainer` + `CommentIndex`
-    * Route: `/#/songs/:songId/comments`
-    * State: `comments`, `songs`
-    * Components:
-      * `CommentIndexItem`
-        * State: `comments[:id]`, `songs[:id]`, `ui`
+
 
 ## Side Bar
   * `SideBar`

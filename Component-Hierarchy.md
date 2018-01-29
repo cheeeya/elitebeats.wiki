@@ -10,7 +10,7 @@
 ## Nav Bar
 * `Nav Bar`
   * Components:
-    * `UserNavContainer` + `UserNav`
+    * `UserNavLinksContainer` + `UserNavLinks`
     * `Song/User Search Bar`
 
 ## Main Page

@@ -43,7 +43,7 @@
               followers: [] 
             }
           },
-         comments: {
+          comments: {
             1: {
              id: 1,
              author_id: 3,

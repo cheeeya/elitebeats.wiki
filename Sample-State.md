@@ -32,6 +32,7 @@
               id: 2,
               username: 'G-EAZY',
               img_url: "<image_url>",
+              info: "G-EAZY",
               followers: [
                  3              
               ]
@@ -40,6 +41,7 @@
               id: 3,
               username: "somebody",
               img_url: "someurl",
+              info: "somebody"
               followers: [] 
             }
           },

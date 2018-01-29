@@ -14,4 +14,16 @@
 
 ## `songs`
 
+| column name | data type | details |
+|-|-|-|
+|id|integer|not null, primary key|
+|title|string|not null|
+|plays|integer|default: 0|
+|likes|integer|default: 0|
+|reposts|integer|default: 0|
+|description|text|
+
 ## `comments`
+| column name | data type | details |
+|-|-|-|
+|id|integer|not null, primary key|

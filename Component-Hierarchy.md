@@ -19,4 +19,4 @@
   * State: `songs[:id]`, `ui`
 
 
-Note: All other components are rendered inside of `MainPage`
+**Note:** All other components are rendered inside of `MainPage`

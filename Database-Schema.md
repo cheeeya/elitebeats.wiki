@@ -26,6 +26,7 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
+* `author_id` references `users`
 ## `comments`
 | column name | data type | details |
 |-|-|-|
@@ -35,6 +36,9 @@
 |body|text|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* `author_id` references `users`
+* `song_id` references `songs`
+
 
 ## `likes`
 | column name | data type | details |
@@ -45,3 +49,5 @@
 |id|integer|not null, primary key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* `user_id` references `users`
+* `song_id` references `songs`

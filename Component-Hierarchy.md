@@ -47,7 +47,7 @@
   * State: `songs[:id]`, `users[:id]`, `ui`
 * `SongUploadContainer` + `SongUpload`
   * Route: `/#/songs/new`
-  * State: `songs.errors`
+  * State: `errors.songupload`
 
 ## Side Bar
   * `SideBar`

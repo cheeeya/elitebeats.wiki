@@ -21,7 +21,6 @@
 |author_id|integer|not null|
 |title|string|not null|
 |plays|integer|default: 0|
-|likes|integer|default: 0|
 |reposts|integer|default: 0|
 |description|text|
 |created_at|datetime|not null|
@@ -34,5 +33,15 @@
 |song_id|integer|not null|
 |author_id|integer|not null|
 |body|text|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+## `likes`
+| column name | data type | details |
+|-|-|-|
+|id|integer|not null, primary key|
+|user_id|integer|not null|
+|song_id|integer|not null|
+|id|integer|not null, primary key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|

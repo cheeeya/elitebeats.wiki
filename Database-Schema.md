@@ -40,7 +40,7 @@
 * `song_id` references `songs`
 
 
-## `likes`
+## `likes` - bonus
 | column name | data type | details |
 |-|-|-|
 |id|integer|not null, primary key|

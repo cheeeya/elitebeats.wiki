@@ -8,10 +8,10 @@
     * `Bottom Music Bar`
 
 ## Nav Bar
-* Nav Bar
+* `Nav Bar`
   * Components:
-    * Session
-    * Song/User Search
+    * `SessionButtonContainer` + `SessionButtons`
+    * `Song/User Search`
 
 ## Main Page
 * Main Page

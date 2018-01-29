@@ -67,12 +67,12 @@
   * `SideBar`
 
 
-  * Components:
-    * `UsersIndexContainer` + `UsersIndex`
+    * Components:
+      * `UsersIndexContainer` + `UsersIndex`
 
 
-      * Route: `/#/users/usersId`
-      * State: `users`, `songs`
-      * Components: 
-        * `SongIndexItem`
-          * State: `songs[:id]`, `users[:id]`, `ui`
+        * Route: `/#/users/usersId`
+        * State: `users`, `songs`
+        * Components: 
+          * `SongIndexItem`
+            * State: `songs[:id]`, `users[:id]`, `ui`

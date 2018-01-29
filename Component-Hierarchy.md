@@ -11,7 +11,7 @@
 * `Nav Bar`
   * Components:
     * `UserNavButtonContainer` + `UserNavButtons`
-    * `Song/User Search`
+    * `Song/User Search Bar`
 
 ## Main Page
 * Main Page

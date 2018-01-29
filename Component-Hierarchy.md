@@ -9,6 +9,8 @@
 
 ## Nav Bar
 * `NavBar`
+
+
   * Components:
     * `SessionButtonsContainer` + `SessionButtons`
       * State: `session`
@@ -24,6 +26,8 @@
 
 ## Music Bar
 * `MusicBar`
+
+
   * Route: `/#/songs/:songId`
   * State: `songs[:id]`, `ui`
 
@@ -32,27 +36,41 @@
 
 ## Session
 * `SessionFormContainer` + `SessionForm`
+
+
   * Route: `/#/login` and `/#/signup`
   * State: `errors.login`
 
 ## Songs
 * `SongIndexContainer` + `SongIndex`
+
+
   * Route: `/#/stream`
   * State: `songs`, `users`
   * Components:
     * `SongIndexItem`
       * State: `songs[:id]`, `users[:id]`, `ui`
+
+
 * `SongShowContainer` + `SongShow`
+
+
   * Route: `/#/songs/:songId`
   * State: `songs[:id]`, `users[:id]`, `ui`
 * `SongUploadContainer` + `SongUpload`
+
+
   * Route: `/#/songs/new`
   * State: `errors.songupload`
 
 ## Side Bar
   * `SideBar`
+
+
   * Components:
     * `UsersIndexContainer` + `UsersIndex`
+
+
       * Route: `/#/users/usersId`
       * State: `users`, `songs`
       * Components: 

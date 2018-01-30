@@ -28,7 +28,7 @@
 * `MusicBar`
 
   * Components:
-    * SongIndexItem
+    * `SongIndexItem`
       * Route: `/#/songs/:songId`
       * State: `songs[:id]`, `ui`
 

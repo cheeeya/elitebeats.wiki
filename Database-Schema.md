@@ -13,6 +13,8 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
+* `follows_id` references `users`
+
 ## `songs`
 
 | column name | data type | details |

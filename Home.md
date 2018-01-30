@@ -1,5 +1,5 @@
-Welcome to the [soundcloud clone] wiki!
-# [something music project] Design Documents
+Welcome to the EliteBeats wiki!
+# EliteBeats Design Documents
 
 * [MVP List](https://github.com/cheeeya/soundcloud/wiki/MVP-List)
 * [Component Hierarchy](https://github.com/cheeeya/soundcloud/wiki/Component-Hierarchy)

@@ -75,7 +75,6 @@
 
 ## Comments
 * `CommentIndexContainer` + `CommentIndex`
-  * Route: `/#/songs/:songId/comments`
   * State: `comments`, `songs`
   * Components:
      * `CommentIndexItem`

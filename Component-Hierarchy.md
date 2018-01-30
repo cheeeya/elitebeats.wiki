@@ -29,8 +29,8 @@
 
   * Components:
     * SongIndexItem
-    * Route: `/#/songs/:songId`
-    * State: `songs[:id]`, `ui`
+      * Route: `/#/songs/:songId`
+      * State: `songs[:id]`, `ui`
 
 
 **Note:** All other components are rendered inside of `MainPage`
